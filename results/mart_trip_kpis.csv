@@ -1,0 +1,13 @@
+category,purpose,total_trips,total_miles,avg_miles,avg_duration_min,avg_speed_mph
+Business,Unspecified,431,4389.3,10.18,23.8,30.3
+Business,Meeting,186,2841.4,15.28,29.8,28.6
+Business,Meal/Entertain,160,911.7,5.7,16.1,21.8
+Business,Errand/Supplies,128,508.0,3.97,13.0,19.5
+Business,Customer Visit,101,2089.5,20.69,33.4,30.3
+Personal,Unspecified,71,504.2,7.1,18.4,20.2
+Business,Temporary Site,50,523.7,10.47,25.9,29.2
+Business,Between Offices,18,197.0,10.94,25.5,25.6
+Personal,Moving,4,18.2,4.55,15.0,18.4
+Business,Airport/Travel,3,16.5,5.5,26.0,13.5
+Personal,Charity ($),1,15.1,15.1,27.0,33.6
+Personal,Commute,1,180.2,180.2,185.0,58.4

@@ -1,0 +1,16 @@
+start_location,stop_location,trip_count,total_miles,avg_duration_min
+Morrisville,Cary,75,395.7,14.9
+Cary,Morrisville,67,380.0,16.0
+Cary,Cary,53,255.9,15.0
+Cary,Durham,36,390.0,20.2
+Durham,Cary,31,324.5,22.0
+Lahore,Lahore,27,97.0,16.9
+Islamabad,Islamabad,25,95.3,15.9
+Cary,Raleigh,23,336.5,30.1
+Karachi,Karachi,22,74.8,16.5
+Raleigh,Cary,21,365.7,32.9
+Westpark Place,Whitebridge,16,32.9,8.3
+Cary,Apex,14,82.6,16.6
+Whitebridge,Westpark Place,14,31.4,7.2
+Apex,Cary,13,75.3,16.9
+Kenner,New Orleans,8,106.2,21.9

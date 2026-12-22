@@ -1,0 +1,2 @@
+raw_rows,clean_rows,missing_purpose_rows,missing_purpose_pct,unknown_location_rows,invalid_duration_rows,failed_date_parse_rows
+1156,1154,502,43.5,211,4,0
