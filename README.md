@@ -11,9 +11,27 @@ This screenshot captures the **BigQuery Studio** environment running an ad-hoc h
 - **SQL Editor:** Lightweight query processing only **27.05 KB** on demand.
 - **Built-in Visualization:** Highlights peak trip volume during midday-to-evening hours alongside a notable spike in average trip duration in the early morning hours.
 
+## Interactive Dashboard Preview
 
+Below is a preview of the **Uber Mobility & Data Quality Telemetry** dashboard built with **Streamlit** and **Plotly**, reading exported mart snapshots (`results/*.csv`) from Google BigQuery.
 
-### Architecture
+### 1. Executive KPIs & Controls
+![Dashboard Overview](docs/Dashboard.png)
+*Dark-mode telemetry overview featuring interactive sidebar filters (`Category`, `Purpose`, metric switcher, and top-corridor slider), five headline KPIs (`1,154` clean trips, `12,194.8` filtered miles, `43.5%` missing purpose, `211` unknown locations, `0` date parse errors), and an automated key takeaway banner.*
+
+### 2. Category Breakdown & Top Corridors
+![Breakdown and Top Corridors](docs/Dashboard2.png)
+*Side-by-side comparison of distance by `Purpose` and `Category` alongside the top 10 most frequent trip corridors (led by `Morrisville → Cary` and `Cary → Morrisville`).*
+
+### 3. Speed vs. Distance Matrix (Outlier Radar)
+![Outlier Radar](docs/Dashboard3.png)
+*Bubble scatter plot mapping average trip distance against average speed to immediately isolate outliers such as `Personal · Commute` (`180.2` mi/trip).*
+
+### 4. Data Quality Audit Funnel
+![Data Quality Audit Funnel](docs/Dashboard4.png)
+*Validation funnel comparing raw ingestion (`1,156` rows) to cleaned staging output (`1,154` rows) while flagging missing purpose (`502`), unknown locations (`211`), and invalid duration records (`4`).*
+
+## Architecture
 
 ```text
 UberDataset.csv (Raw CSV)
