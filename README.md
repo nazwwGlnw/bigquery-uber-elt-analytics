@@ -31,6 +31,9 @@ Below is a preview of the **Uber Mobility & Data Quality Telemetry** dashboard b
 ![Data Quality Audit Funnel](docs/Dashboard4.png)
 *Validation funnel comparing raw ingestion (`1,156` rows) to cleaned staging output (`1,154` rows) while flagging missing purpose (`502`), unknown locations (`211`), and invalid duration records (`4`).*
 
+## New Dashboard 
+[Watch New Dashboard Demo](https://github.com/nazwwGlnw/bigquery-uber-elt-analytics/blob/main/new%20dashboard.mp4)
+
 ## Architecture
 
 ```text
